@@ -1,0 +1,30 @@
+{
+  "enrollment_with_la": {
+    "sd_total": 1.7299463405053734,
+    "sd_within": 0.1593999645156424,
+    "sd_twfe_resid": 0.06595116836742107,
+    "treated_baseline_mean": 15434.307692307691,
+    "n_counties": 56
+  },
+  "redemption_with_la": {
+    "sd_total": 7.581986697721411,
+    "sd_within": 4.718724678331017,
+    "sd_twfe_resid": 4.0141220357599705,
+    "treated_baseline_mean": 92.49027027027027,
+    "n_counties": 55
+  },
+  "enrollment_without_la": {
+    "sd_total": 1.6464344677970493,
+    "sd_within": 0.158187160665411,
+    "sd_twfe_resid": 0.06590056741103859,
+    "treated_baseline_mean": 8654.71052631579,
+    "n_counties": 55
+  },
+  "redemption_without_la": {
+    "sd_total": 7.633171396910948,
+    "sd_within": 4.749491066062108,
+    "sd_twfe_resid": 4.050712234421693,
+    "treated_baseline_mean": 92.30694444444445,
+    "n_counties": 54
+  }
+}

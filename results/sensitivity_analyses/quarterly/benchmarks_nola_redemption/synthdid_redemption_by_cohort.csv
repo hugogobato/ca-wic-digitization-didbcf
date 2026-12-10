@@ -1,0 +1,4 @@
+"method","cohort","n_treated","estimate","se","lower","upper","status","weight"
+"synthdid",39,2,-0.708249943234205,2.5904399495188,-5.78541898845287,4.36891910198446,"ok",521.29
+"synthdid",40,34,NA,NA,NA,NA,"skipped_unbalanced_panel",NA
+"synthdid",41,2,0.785762821754075,0.412622876497129,-0.0229631617567445,1.59448880526489,"ok",187.376666666667

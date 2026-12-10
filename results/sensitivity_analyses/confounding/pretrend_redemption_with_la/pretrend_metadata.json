@@ -1,0 +1,14 @@
+{
+  "mode": "pretrend",
+  "github_repo": "https://github.com/hugogobato/DiD-BCF",
+  "git_commit": "a1da9fc11f755625dfc19b438303cce07413713a",
+  "engine_sha256": "db72e5f153b2a2975cce0c917550c1d87c4e5a53c43f3b4b91e1219d928b274d",
+  "outcome": "redemption",
+  "freq": "monthly",
+  "exclude_la": false,
+  "rfx": "unit",
+  "n_rows": 6512,
+  "n_counties": 55,
+  "n_draws": 1500,
+  "elapsed_seconds": 850.34
+}

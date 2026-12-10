@@ -1,0 +1,23 @@
+# Data files (not redistributed in this repository)
+*.rds
+*.RData
+dfp2_exported.csv
+data/
+
+# Summaries, notes, and drafts
+*.pdf
+*.tex
+*.aux
+*.log
+*.synctex.gz
+*.qmd
+*.docx
+email_*.txt
+
+# Environment and OS artifacts
+__pycache__/
+*.pyc
+.venv/
+.didbcf_github/
+*Zone.Identifier*
+.DS_Store

@@ -1,0 +1,76 @@
+{
+  "input": "dfp2.rds (not distributed)",
+  "github_repo": "https://github.com/hugogobato/DiD-BCF",
+  "git_commit": "a1da9fc11f755625dfc19b438303cce07413713a",
+  "python_model": "<didbcf_github>/DiD-BCF/simulation_studies/didbcf_campaigns/pretrend_sensitivity_and_application/source_workspace/DiD-BCF/didbcf_structured/__init__.py",
+  "engine": {
+    "specification": {
+      "variant": "repaired",
+      "build_manifest_sha256": "12f509b5baff3657a246aea9f565ec042a624ed92a29fca2aa8ef4076a4e23be",
+      "patch_sha256": "b18a0a97e3302496b439bf8825ec0b5eeaa5bdba1a67287b5b92d6b84566c118",
+      "source_hashes": {
+        "include/stochtree/tree_sampler.h": "5e3375bf1bb0e23cd355d4c8d9b1b19e38dfcca0ca163f81996d96cfc4295319",
+        "src/cutpoint_candidates.cpp": "a60917dd01e468ea591ddd78878be72fc6701227b193cfeb8c5c1636dd8079e7"
+      },
+      "archives": {
+        "boost_math": "9c712659fb947ec87bd41a0d25a620598b7964965c6858b097f55c1bfc5897b0",
+        "eigen": "348e54987bbfac329d26acc626325febdc85982fd7a7087b968054cea79714ab",
+        "fast_double_parser": "6ee728d641a12dbe2f4fe7c3ae2044fddc671a144ca9fa56e9171514251475a9",
+        "fmt": "9c62261229fe117c5b7fc5a104dbe0cd920b84a69436deb58bb3f91e5fc762af",
+        "pybind11": "92d91803e06e8c3b06371700ad9afa06b0835020a9910f2123740961551c1acd",
+        "stochtree": "9ad59b427d8552c12c05daf2aa4212fe089a337f0282c448e57f9223e77e6a8b"
+      },
+      "target_prior": "raw depth/split/feature/uniform-node-range prior globally restricted and normalized on minleaf/maxdepth-feasible numeric trees"
+    },
+    "build_identity": "2b7aa067cb34379801528da49cb90a9f6bc297ec21fc54099783e71366b99dc6",
+    "extension_sha256": "db72e5f153b2a2975cce0c917550c1d87c4e5a53c43f3b4b91e1219d928b274d",
+    "python": "3.12.13",
+    "site_files_sha256": "98f543f823efbd693a29a0d6dbd99d333ba467d462d8887e70582a0dce0652df"
+  },
+  "dependencies": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "cmake": "4.3.4",
+    "matplotlib": "3.11.0"
+  },
+  "prior": {
+    "method_version": "0.2.0-proper-ig",
+    "global_prior": {
+      "sigma2_shape": 2.0,
+      "sigma2_rate": 1.0,
+      "sample_intercept": true,
+      "intercept_prior_var": null
+    },
+    "variance_prior_scale": "standardized_outcome",
+    "outcome_std": 1.7276546005849016,
+    "outcome_mean": 8.596259430116099,
+    "effect_by_cohort": true
+  },
+  "route": "structured",
+  "rfx": "none",
+  "outcome": "enrollment",
+  "freq": "monthly",
+  "exclude_la": false,
+  "baseline_covariates": [
+    "medicaid_baseline",
+    "sum_vendors",
+    "terrain"
+  ],
+  "effect_modifiers": [
+    "sum_vendors"
+  ],
+  "n_rows": 6832,
+  "n_counties": 56,
+  "n_periods": 122,
+  "n_treated_post_rows": 185,
+  "n_draws": 1500,
+  "identification_check": {
+    "rows_checked": 185,
+    "max_abs_tau_minus_contrast": 0.0,
+    "identified": true
+  },
+  "elapsed_seconds": 873.65,
+  "estimands_sha256": "dd124a9db660aade70ef95be6926fb62b653dd15e9f7dbec160a4a8223ed7c49"
+}

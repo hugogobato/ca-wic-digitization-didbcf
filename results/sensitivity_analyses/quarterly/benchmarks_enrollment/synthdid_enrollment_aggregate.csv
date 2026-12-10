@@ -1,0 +1,2 @@
+"method","cohort","n_treated","estimate","se","lower","upper","status"
+"synthdid_weighted_cohort_average",NA,NA,-0.0822203198857207,0.0170876256419913,-0.115711450989501,-0.0487291887819409,"descriptive; cohort SEs treated as independent"
